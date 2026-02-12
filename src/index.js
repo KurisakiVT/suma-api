@@ -1,6 +1,9 @@
 const express = require("express");
+const cors = require("cors");
+
 const app = express();
 
+app.use(cors()); // 👈 ESTA LINEA ES LA CLAVE
 app.use(express.json());
 
 app.post("/api/operacion", (req, res) => {
